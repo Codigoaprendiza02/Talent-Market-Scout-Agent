@@ -1,1 +1,16 @@
 PRD.md
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+outputs/
+*.pdf
+.streamlit/secrets.toml
