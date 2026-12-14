@@ -3,11 +3,25 @@
 from __future__ import annotations
 
 import json
+import os
+from pathlib import Path
+import sys
 from typing import Any
 import uuid
 
 from langgraph.types import Command
 import streamlit as st
+
+_SRC_DIR = Path(__file__).resolve().parent / "src"
+if _SRC_DIR.is_dir() and str(_SRC_DIR) not in sys.path:
+    sys.path.insert(0, str(_SRC_DIR))
+
+try:
+    for _secret_key, _secret_val in st.secrets.items():
+        if isinstance(_secret_val, (str, int, float, bool)) and _secret_key not in os.environ:
+            os.environ[_secret_key] = str(_secret_val)
+except Exception:
+    pass
 
 from scout.graph import build_graph
 from scout.schemas import HiringRequest, MarketBrief
