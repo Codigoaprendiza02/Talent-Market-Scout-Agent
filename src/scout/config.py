@@ -7,13 +7,13 @@ load_dotenv(override=False)
 
 # --- LLM Models (LangChain init_chat_model format: "<provider>:<model>") ---
 EXTRACTION_MODEL: str = os.getenv(
-    "SCOUT_EXTRACTION_MODEL", "google_genai:gemini-3.5-flash-lite"
+    "SCOUT_EXTRACTION_MODEL", "google_genai:gemini-3.1-flash-lite"
 )
 BRIEF_MODEL: str = os.getenv(
-    "SCOUT_BRIEF_MODEL", "google_genai:gemini-3.8-flash"
+    "SCOUT_BRIEF_MODEL", "google_genai:gemini-3.5-flash-lite"
 )
 FALLBACK_MODEL: str = os.getenv(
-    "SCOUT_FALLBACK_MODEL", "google_genai:gemini-3.5-flash"
+    "SCOUT_FALLBACK_MODEL", "google_genai:gemini-3.5-flash-lite"
 )
 LLM_TEMPERATURE: float = 0.0
 LLM_MAX_VALIDATION_RETRIES: int = 2
@@ -30,22 +30,22 @@ MAX_QUESTIONS_PER_ROUND: int = 3
 # Re-ask an unresolved blocking slot at most 3 times (narrower each time), then default.
 MAX_ASKS_PER_SLOT: int = 3
 # Safety backstop against infinite loops; never reached in normal runs.
-SAFETY_MAX_ROUNDS: int = 8
+SAFETY_MAX_ROUNDS: int = 10
 ASK_REGION_SCOPE: bool = False
 ENABLE_PLAN_APPROVAL: bool = False
 
 # --- Fetching & Broadening Limits ---
-# Below 30 postings, salary percentiles and skill shares become statistically unstable.
-MIN_POSTINGS: int = 30
+# Broaden when fewer than 100 relevant postings are collected (up to MAX_BROADEN_RETRIES).
+MIN_POSTINGS: int = 100
 MAX_BROADEN_RETRIES: int = 2
-TARGET_N: int = 100
+TARGET_N: int = 150
 MAX_N: int = 400
 MAX_DAYS_OLD_LADDER: tuple[int, ...] = (30, 60, 90)
 
 # --- Analysis & Batching ---
 # 50 postings per batch balances extraction accuracy against LLM context/cost.
 BATCH_SIZE: int = 50
-SNIPPET_MAX_CHARS: int = 600
+SNIPPET_MAX_CHARS: int = 450
 TOP_SKILLS_LIMIT: int = 15
 TOP_EMPLOYERS_LIMIT: int = 10
 
@@ -58,6 +58,9 @@ WEEKS_PER_YEAR: int = 52
 DAYS_PER_YEAR: int = 260
 SALARY_TRIM_LOWER_QUANTILE: float = 0.01
 SALARY_TRIM_UPPER_QUANTILE: float = 0.99
+OUTLIER_TRIM_MIN_SAMPLES: int = 20
+MIN_PLAUSIBLE_ANNUAL_USD: float = 1500.0
+MAX_PLAUSIBLE_ANNUAL_USD: float = 2_000_000.0
 SALARY_BAND_TOLERANCE: float = 0.15
 
 # Default currency per Adzuna country code.

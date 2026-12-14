@@ -1,0 +1,38 @@
+[
+  {
+    "slot": "role",
+    "question": "Which specific role focus or subrole should we search?",
+    "answer": "Software Engineer",
+    "round": 1
+  },
+  {
+    "slot": "seniority",
+    "question": "What seniority level are you targeting?",
+    "answer": "Mid-level",
+    "round": 1
+  },
+  {
+    "slot": "remote",
+    "question": "What work mode should we focus on (remote, hybrid, or onsite)?",
+    "answer": "Remote",
+    "round": 1
+  },
+  {
+    "slot": "currency",
+    "question": "Which currency should compensation stats be reported in?",
+    "answer": "USD",
+    "round": 2
+  },
+  {
+    "slot": "budget",
+    "question": "(Optional) What is your target compensation budget or salary range?",
+    "answer": "no preference",
+    "round": 2
+  },
+  {
+    "slot": "company_context",
+    "question": "(Optional) Tell us briefly about the company/team for personalized advice:",
+    "answer": "no preference",
+    "round": 2
+  }
+]

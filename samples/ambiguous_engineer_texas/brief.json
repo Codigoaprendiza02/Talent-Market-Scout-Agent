@@ -1,0 +1,96 @@
+{
+  "summary": "The market for remote Mid-level Software Engineers in Texas shows robust demand with 113 relevant postings out of 709 total. Compensation data reflects a median annual salary of 140000.00 USD, with artificial intelligence emerging as a top skill signal aligned with remote work preferences.",
+  "insights": [
+    {
+      "statement": "There is strong active demand with 113 relevant postings identified for remote software engineers in Texas.",
+      "dimension": "demand",
+      "confidence": "High",
+      "n_postings": 113,
+      "evidence_ids": [
+        "6003624252",
+        "6003623661",
+        "6003623478",
+        "6003622858",
+        "6003322343"
+      ]
+    },
+    {
+      "statement": "Market pay is disclosed across 43 listings, establishing a median annual salary of 140000.00 USD.",
+      "dimension": "compensation",
+      "confidence": "Medium",
+      "n_postings": 43,
+      "evidence_ids": [
+        "6003322343",
+        "6003322144",
+        "6003009081",
+        "6003009110",
+        "6003009112"
+      ]
+    },
+    {
+      "statement": "Artificial intelligence and net are among the leading technical skills demanded in this talent pool.",
+      "dimension": "skills",
+      "confidence": "Medium",
+      "n_postings": 13,
+      "evidence_ids": [
+        "6003622858",
+        "6003274140",
+        "6002707984",
+        "6002437146",
+        "6002373223"
+      ]
+    }
+  ],
+  "recommendations": {
+    "job_title": "Mid-level Software Engineer",
+    "salary_band": {
+      "min": 114700.0,
+      "max": 168750.0,
+      "currency": "USD",
+      "period": "annual",
+      "basis": "P25-P75 of 43 disclosed annualised salaries"
+    },
+    "top_skills": [
+      "artificial intelligence",
+      "net",
+      "aws",
+      "c#",
+      "grafana"
+    ]
+  },
+  "outlook": {
+    "rating": "Competitive",
+    "reason": "High active demand (709 total, 85.0% in last 14d) increases competition."
+  },
+  "competitor_insights": [],
+  "run_notes": {
+    "questions_asked": [
+      "Which specific role focus or subrole should we search?",
+      "What seniority level are you targeting?",
+      "What work mode should we focus on (remote, hybrid, or onsite)?",
+      "Which currency should compensation stats be reported in?",
+      "(Optional) What is your target compensation budget or salary range?",
+      "(Optional) Tell us briefly about the company/team for personalized advice:"
+    ],
+    "answers": [
+      "Software Engineer",
+      "Mid-level",
+      "Remote",
+      "USD",
+      "no preference",
+      "no preference"
+    ],
+    "postings_analysed": 113,
+    "retries_used": 0,
+    "assumptions": [
+      "Assumption (location): Texas read as the whole state"
+    ],
+    "warnings": [
+      "excluded 68 predicted salary values from disclosed pay",
+      "dropped 2 salary outlier(s) during normalization",
+      "descriptions are Adzuna snippets (not full job descriptions)"
+    ],
+    "suggested_job_description": "Role Summary: We are seeking a Mid-level Software Engineer to join our team in a remote capacity. Key Responsibilities: Design, develop, and maintain software solutions while collaborating with cross-functional teams. Required Skills: artificial intelligence, net, aws, c#, grafana. Compensation note: The anticipated salary range is 114700.00 to 168750.00 USD annually.",
+    "competitor_note": ""
+  }
+}

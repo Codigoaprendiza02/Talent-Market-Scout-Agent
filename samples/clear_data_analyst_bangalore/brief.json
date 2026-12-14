@@ -1,0 +1,80 @@
+{
+  "summary": "Demand for Mid-level Data Analyst roles in Bangalore, India shows high activity with 102 relevant postings, though hybrid work alignment is limited to 3 postings. Market pay disclosure is currently insufficient to determine median compensation. Artificial intelligence emerges as a top skill signal in this competitive market landscape.",
+  "insights": [
+    {
+      "statement": "There is strong active demand with 102 relevant postings and 88.24% posted in the last 14 days.",
+      "dimension": "demand",
+      "confidence": "Medium",
+      "n_postings": 102,
+      "evidence_ids": [
+        "6003160704",
+        "6002709356",
+        "6002221089",
+        "6002220974",
+        "6002220781"
+      ]
+    },
+    {
+      "statement": "Market pay disclosure is insufficient with only 3 disclosed salaries, preventing the calculation of reliable compensation percentiles.",
+      "dimension": "compensation",
+      "confidence": "Low",
+      "n_postings": 102,
+      "evidence_ids": [
+        "6003160704",
+        "6002709356",
+        "6002221089",
+        "6002220974",
+        "6002220781"
+      ]
+    },
+    {
+      "statement": "Artificial intelligence appears as a leading skill signal, appearing in 6.86% of relevant postings.",
+      "dimension": "skills",
+      "confidence": "Low",
+      "n_postings": 7,
+      "evidence_ids": [
+        "5996916287",
+        "5994826359",
+        "5997133600",
+        "5991318935",
+        "5988869388"
+      ]
+    }
+  ],
+  "recommendations": {
+    "job_title": "Mid-level Data Analyst",
+    "salary_band": {
+      "min": null,
+      "max": null,
+      "currency": "INR",
+      "period": "annual",
+      "basis": "Insufficient market pay disclosure to establish percentiles"
+    },
+    "top_skills": [
+      "artificial intelligence",
+      "sql",
+      "etl",
+      "power bi",
+      "pyspark"
+    ]
+  },
+  "outlook": {
+    "rating": "Competitive",
+    "reason": "High active demand (202 total, 88.2% in last 14d) increases competition (-1)."
+  },
+  "competitor_insights": [],
+  "run_notes": {
+    "questions_asked": [],
+    "answers": [],
+    "postings_analysed": 102,
+    "retries_used": 1,
+    "assumptions": [],
+    "warnings": [
+      "fewer than 5 disclosed salaries (3); compensation percentiles omitted",
+      "descriptions are Adzuna snippets (not full job descriptions)",
+      "Broaden #1: added title synonyms ['Business Intelligence Analyst', 'Reporting Analyst', 'Analytics Specialist']."
+    ],
+    "suggested_job_description": "Role Summary: We are seeking a Mid-level Data Analyst to join our team in Bangalore, India. Key Responsibilities: Analyze complex datasets, build data pipelines and dashboards, and collaborate with cross-functional teams to deliver actionable insights. Required Skills: artificial intelligence, sql, etl, power bi, pyspark. Compensation note: Competitive market rate based on experience.",
+    "competitor_note": ""
+  }
+}
